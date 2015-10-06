@@ -1,3 +1,8 @@
+Tutorial I am working on:
+* [Tutorial 4](https://hackhands.com/finishing-Angular-TODO-application-deploying-production/)
+
+Hjemme: We spoke already about how folder structure is important when the application gets
+På jobb: outing with ngRouter 
 
 Useful links: 
 * [Link to complete MEAN tutorial projects](https://github.com/Hitman666)
