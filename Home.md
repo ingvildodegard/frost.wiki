@@ -5,6 +5,7 @@ Useful links:
 Readings suggestions: 
 * [Things I wish I were told about angular js.html](http://ruoyusun.com/2013/05/25/things-i-wish-i-were-told-about-angular-js.html)
 * [Angular codeschool notes from Nikola Breznjak](http://www.nikola-breznjak.com/blog/javascript/angular/angular-codeschool-notes/)
+* [salt and password encryption](http://stackoverflow.com/questions/17201450/salt-and-hash-password-in-nodejs-w-crypto)
 * [hirez.io](http://www.hirez.io/) Topics looked interesting, but could not find any links
 * [Official angularjs directive documentation and tutorial](https://docs.angularjs.org/guide/directive)
 * [Official angularjs bootstrap documentation](https://docs.angularjs.org/guide/bootstrap)
