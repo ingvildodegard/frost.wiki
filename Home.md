@@ -4,5 +4,8 @@ Useful links:
 
 Readings suggestions: 
 * [Things I wish I were told about angular js.html](http://ruoyusun.com/2013/05/25/things-i-wish-i-were-told-about-angular-js.html)
-* [Official bootstrap documentation](https://docs.angularjs.org/guide/bootstrap)
+* [Angular codeschool notes from Nikola Breznjak](http://www.nikola-breznjak.com/blog/javascript/angular/angular-codeschool-notes/)
+* [hirez.io](http://www.hirez.io/) Topics looked interesting, but could not find any links
+* [Official angularjs directive documentation and tutorial](https://docs.angularjs.org/guide/directive)
+* [Official angularjs bootstrap documentation](https://docs.angularjs.org/guide/bootstrap)
 * [Mongoose documentation](http://mongoosejs.com/docs/2.7.x/docs/defaults.html) (for example information about default values, custom getters/setters, virtual attributes, custom methods and statics, custom validation, custom references to other document inside a document)
