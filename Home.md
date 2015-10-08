@@ -2,7 +2,7 @@ Tutorial I am working on:
 * [Tutorial 4](https://hackhands.com/finishing-Angular-TODO-application-deploying-production/)
 
 Hvor langt har jeg kommet: 
-* Hjemme: We spoke already about how folder structure is important when the application gets
+* Hjemme: Basically, you'll use AngularJS services to fetch data from your server, or share the data between controller
 * På jobb: outing with ngRouter 
 
 Useful links: 
