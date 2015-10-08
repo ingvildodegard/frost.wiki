@@ -7,6 +7,7 @@ Hvor langt har jeg kommet:
 
 Useful links: 
 * [Link to complete MEAN tutorial projects](https://github.com/Hitman666)
+* [Suggestion for Hackathon topics](http://www.programmableweb.com/news/most-popular-apis-used-hackathons/elsewhere-web/2015/10/04)
 
 Readings suggestions: 
 * [Things I wish I were told about angular js.html](http://ruoyusun.com/2013/05/25/things-i-wish-i-were-told-about-angular-js.html)
