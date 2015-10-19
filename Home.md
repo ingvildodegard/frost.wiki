@@ -23,3 +23,5 @@ Readings suggestions:
 Proxy settings:
 * set https_proxy http://www-proxy.statoil.no:80
 * set http_proxy http://www-proxy.statoil.no:80
+
+[Notes from hackathon](Notes from hackathon)
