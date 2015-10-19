@@ -1,10 +1,13 @@
 Tutorial I am working on:
 * [Tutorial 4](https://hackhands.com/finishing-Angular-TODO-application-deploying-production/)
-* [Tutorial Azure til hackathon](https://azure.microsoft.com/en-us/documentation/articles/web-sites-nodejs-develop-deploy-mac/) har kommet til 4.Push your changes to Azure by using the following command
 
 Hvor langt har jeg kommet: 
 * Hjemme: Basically, you'll use AngularJS services to fetch data from your server, or share the data between controller
 * På jobb: outing with ngRouter 
+
+[Mongodb setup](Mongodb setup)
+
+* [Tutorial Azure til hackathon](https://azure.microsoft.com/en-us/documentation/articles/web-sites-nodejs-develop-deploy-mac/) har kommet til 4.Push your changes to Azure by using the following command
 
 Useful links: 
 * [Link to complete MEAN tutorial projects](https://github.com/Hitman666)
