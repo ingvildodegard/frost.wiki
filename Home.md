@@ -24,11 +24,7 @@ Readings suggestions:
 * [https://www.npmjs.com/](https://www.npmjs.com/)
 
 
-Proxy settings:
-Når jeg kjører på Statoil-nettet må disse være satt. Men de må fjernes når jeg kjører hjemme.
-* set https_proxy http://www-proxy.statoil.no:80
-* set http_proxy http://www-proxy.statoil.no:80
+[Proxy settings](Proxy settings)
 
-I git bash må jeg bruke export i stedet for set.
 
 [Notes from hackathon](Notes from hackathon)
