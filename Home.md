@@ -22,6 +22,7 @@ Readings suggestions:
 
 
 Proxy settings:
+Når jeg kjører på Statoil-nettet må disse være satt. Men de må fjernes når jeg kjører hjemme.
 * set https_proxy http://www-proxy.statoil.no:80
 * set http_proxy http://www-proxy.statoil.no:80
 
