@@ -18,3 +18,8 @@ Readings suggestions:
 * [Official angularjs directive documentation and tutorial](https://docs.angularjs.org/guide/directive)
 * [Official angularjs bootstrap documentation](https://docs.angularjs.org/guide/bootstrap)
 * [Mongoose documentation](http://mongoosejs.com/docs/2.7.x/docs/defaults.html) (for example information about default values, custom getters/setters, virtual attributes, custom methods and statics, custom validation, custom references to other document inside a document)
+
+
+Proxy settings:
+* set https_proxy http://www-proxy.statoil.no:80
+* set http_proxy http://www-proxy.statoil.no:80
