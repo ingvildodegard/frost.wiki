@@ -18,6 +18,7 @@ Useful links:
 * [LKSK sitt eksempel på grunt. Se på gruntfile.js](https://github.com/Statoil/2015-Q3-DeveloperCommunity-Hackathons)
 
 Readings suggestions: 
+* (Presentation from Hachathon](http://stdocker.cloudapp.net:8080/#/)
 * [Things I wish I were told about angular js.html](http://ruoyusun.com/2013/05/25/things-i-wish-i-were-told-about-angular-js.html)
 * [Angular codeschool notes from Nikola Breznjak](http://www.nikola-breznjak.com/blog/javascript/angular/angular-codeschool-notes/)
 * [salt and password encryption](http://stackoverflow.com/questions/17201450/salt-and-hash-password-in-nodejs-w-crypto)
