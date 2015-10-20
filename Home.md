@@ -15,7 +15,7 @@ Useful links:
 
 
 * [testing nodeJs with Mocha and Chai](http://mherman.org/blog/2015/09/10/testing-node-js-with-mocha-and-chai/#.ViXvl34rJD8)
-* [LKSK sitt eksempel på grunt](https://github.com/Statoil/2015-Q3-DeveloperCommunity-Hackathons)
+* [LKSK sitt eksempel på grunt. Se på gruntfile.js](https://github.com/Statoil/2015-Q3-DeveloperCommunity-Hackathons)
 
 Readings suggestions: 
 * [Things I wish I were told about angular js.html](http://ruoyusun.com/2013/05/25/things-i-wish-i-were-told-about-angular-js.html)
