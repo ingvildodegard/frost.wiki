@@ -32,7 +32,7 @@ Readings suggestions:
 
 [Proxy settings](Proxy settings)
 
-
-[Notes from hackathon](Notes from hackathon)
+* Sett opp Visual Studio Code
+* [Notes from hackathon](Notes from hackathon)
 
 git config ett eller annet confighelper for å sette passord
