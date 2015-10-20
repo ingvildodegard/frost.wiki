@@ -13,6 +13,9 @@ Useful links:
 * [Link to complete MEAN tutorial projects](https://github.com/Hitman666)
 * [Suggestion for Hackathon topics](http://www.programmableweb.com/news/most-popular-apis-used-hackathons/elsewhere-web/2015/10/04)
 
+
+* [testing nodeJs with Mocha and Chai](http://mherman.org/blog/2015/09/10/testing-node-js-with-mocha-and-chai/#.ViXvl34rJD8)
+
 Readings suggestions: 
 * [Things I wish I were told about angular js.html](http://ruoyusun.com/2013/05/25/things-i-wish-i-were-told-about-angular-js.html)
 * [Angular codeschool notes from Nikola Breznjak](http://www.nikola-breznjak.com/blog/javascript/angular/angular-codeschool-notes/)
