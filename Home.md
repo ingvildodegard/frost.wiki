@@ -3,7 +3,7 @@ Tutorial I am working on:
 
 Hvor langt har jeg kommet: 
 * Hjemme: Basically, you'll use AngularJS services to fetch data from your server, or share the data between controller
-* På jobb: outing with ngRouter 
+* På jobb: ferdig
 
 [Mongodb setup](Mongodb setup)
 
