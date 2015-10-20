@@ -34,3 +34,5 @@ Readings suggestions:
 
 
 [Notes from hackathon](Notes from hackathon)
+
+git config ett eller annet confighelper for å sette passord
