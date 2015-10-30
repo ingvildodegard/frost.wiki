@@ -5,6 +5,9 @@ Hvor langt har jeg kommet:
 * Hjemme: Basically, you'll use AngularJS services to fetch data from your server, or share the data between controller
 * På jobb: ferdig
 
+Playground:
+Har kopiert tutorial4 til Pitchplanner2. Vil strippe bort ting, og lage et skall. Prøvde med Grunt, men fant ikke ut hvordan jeg starter slik at den kjører kontinuerlig.
+
 [Mongodb setup](Mongodb setup)
 
 * [Tutorial Azure til hackathon](https://azure.microsoft.com/en-us/documentation/articles/web-sites-nodejs-develop-deploy-mac/) har kommet til 4.Push your changes to Azure by using the following command
