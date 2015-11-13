@@ -13,6 +13,7 @@ Hvor langt har jeg kommet:
 * [Tutorial Azure til hackathon](https://azure.microsoft.com/en-us/documentation/articles/web-sites-nodejs-develop-deploy-mac/) har kommet til 4.Push your changes to Azure by using the following command
 
 Useful links: 
+* [Tutorial for Node js and bootstrap, og en del mer. Så bra ut](http://www.sitepoint.com/build-node-js-powered-chatroom-web-app-chatroom-ui-bootstrap/)
 * [Link to complete MEAN tutorial projects](https://github.com/Hitman666)
 * [Suggestion for Hackathon topics](http://www.programmableweb.com/news/most-popular-apis-used-hackathons/elsewhere-web/2015/10/04)
 
