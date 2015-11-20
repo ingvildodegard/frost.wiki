@@ -10,4 +10,4 @@ Gjorde litt research i forhold til hvordan ting henger sammen:
 * sjekket dette inn på pitchplanner. Kan bruke commit-id 196da38d9705f16a9dfc8779852030bf9352fd4a som skall. Men her ligger også all logikken relatert til todo.
 
 Team management:
-* teams.server.controller.js: Her mangler en del
+* Begynte å legge inn team, men kom ikke så langt. Legg først inn team på samme måte som todo og user, og deretter kan jeg bytte ut mongoose med mongolab. 
