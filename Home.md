@@ -5,8 +5,9 @@ Hvor langt har jeg kommet:
 * Hjemme: Basically, you'll use AngularJS services to fetch data from your server, or share the data between controller
 * På jobb: ferdig
 
-[Playground](Playground)
 
+
+* [Playground](Playground)
 * [Azure](Azure)
 * [Mongodb setup](Mongodb setup)
 
