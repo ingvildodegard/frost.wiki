@@ -8,3 +8,6 @@ Gjorde litt research i forhold til hvordan ting henger sammen:
 * Server: i app/routes/... står det definert hvor de ulike webadressene routes. Det står her at "/" skal føre til at index blir rendret, som gjør at vi leser index.ejs
 * Client: i public/pitchplanner/config/... står det definert hvor de ulike webadressene routes. Det står her at "/" skal føre til at vi laster pitchplanner/views/pitchplanner.client.view.html. Alt som står på førstesiden ligger i denne html-filen
 * sjekket dette inn på pitchplanner. Kan bruke commit-id 196da38d9705f16a9dfc8779852030bf9352fd4a som skall. Men her ligger også all logikken relatert til todo.
+
+Team management:
+* teams.server.controller.js: Her mangler en del
