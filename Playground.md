@@ -1,4 +1,4 @@
-Har kopiert tutorial4 til Pitchplanner2. Vil strippe bort ting, og lage et skall. Prøvde med Grunt, men fant ikke ut hvordan jeg starter slik at den kjører kontinuerlig.
+Har kopiert tutorial4 til Pitchplanner. Vil strippe bort ting, og lage et skall. Prøvde med Grunt, men fant ikke ut hvordan jeg starter slik at den kjører kontinuerlig.
 
 
 Gjorde litt research i forhold til hvordan ting henger sammen:
