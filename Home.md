@@ -1,9 +1,5 @@
 Tutorial I am working on:
-* [Tutorial 4](https://hackhands.com/finishing-Angular-TODO-application-deploying-production/)
-
-Hvor langt har jeg kommet: 
-* Hjemme: Basically, you'll use AngularJS services to fetch data from your server, or share the data between controller
-* På jobb: ferdig
+* [Mean Tutorial 4](https://hackhands.com/finishing-Angular-TODO-application-deploying-production/)
 
 
 Div
