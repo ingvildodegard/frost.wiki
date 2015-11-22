@@ -12,3 +12,4 @@ Gjorde litt research i forhold til hvordan ting henger sammen:
 Team management:
 * Begynte å legge inn team, men kom ikke så langt. Legg først inn team på samme måte som todo og user, og deretter kan jeg bytte ut mongoose med mongolab. 
 * La applikasjonen ut i Azure, men det virket ikke nå. Det er jo sikkert pga manglende mongodatabase. Jeg satte mongo_pw som miljøvariabel i Azure. Bruk dette til å sette opp mongolab etter hvert. Se på det som ble gjort på hackathon på testinod.
+* La inn team. Fikk ikke koblet inn contactperson skikkelig. Det som er sjekket inn virker nå en del, men ikke det som går på contactperson. Prøvde å fikse dette, men det gikk dårlig. Det ligger på stashen...
