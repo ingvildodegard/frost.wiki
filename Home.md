@@ -7,6 +7,7 @@ Div
 * [Azure](Azure)
 * [Mongodb setup](Mongodb setup)
 * [Mongolab](Mongolab)
+* "git push origin feature_branch_name" to push new branch
 
 * [Tutorial Azure til hackathon](https://azure.microsoft.com/en-us/documentation/articles/web-sites-nodejs-develop-deploy-mac/) har kommet til 4.Push your changes to Azure by using the following command
 
