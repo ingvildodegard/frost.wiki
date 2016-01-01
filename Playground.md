@@ -17,4 +17,4 @@ Team management:
 
 Koblet til Azure: 
 * [Azure i LKSK presentasjon](http://stdocker.cloudapp.net:8080/#/5/1)
-* [Mongolag i LKSK presentasjon](http://stdocker.cloudapp.net:8080/#/7/2)
+* [Mongolab i LKSK presentasjon](http://stdocker.cloudapp.net:8080/#/7/2)
