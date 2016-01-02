@@ -17,6 +17,7 @@ Team management:
 FROST: 
 * Frost ligger nå i BitBucket!!
 * Jeg får ikke startet applikasjonen på Azure. Skjønner ikke helt hvorfor. Klarer ikke se noe i loggene.
+* Se litt på [denne Hackhands demoen - Instagram](https://hackhands.com/building-instagram-clone-angularjs-satellizer-nodejs-mongodb/)
 
 Koblet til Azure: 
 * [Azure i LKSK presentasjon](http://stdocker.cloudapp.net:8080/#/5/1)
