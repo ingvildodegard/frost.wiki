@@ -16,6 +16,7 @@ Team management:
 
 FROST: 
 * Frost ligger nå i BitBucket!!
+* Jeg får ikke startet applikasjonen på Azure. Skjønner ikke helt hvorfor. Klarer ikke se noe i loggene.
 
 Koblet til Azure: 
 * [Azure i LKSK presentasjon](http://stdocker.cloudapp.net:8080/#/5/1)
