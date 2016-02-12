@@ -1,5 +1,9 @@
 Husk å sette proxy-settings hvis jeg er på jobb. Evnt. bruk telefonen.
 
+Jobb-pc:
+Status frost: Tror det virker mot Mongolab
+Status pitchplanner: Får det ikke til å virke mot Mongolab, men fikk autentiseringsfeil. Så at det var en eldre versjon av mongoose i package.json. Oppdaterte dette, men greide ikke kjøre npm install.
+
 Har kopiert tutorial4 til Pitchplanner. Vil strippe bort ting, og lage et skall. Prøvde med Grunt, men fant ikke ut hvordan jeg starter slik at den kjører kontinuerlig.
 
 
