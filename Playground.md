@@ -1,3 +1,5 @@
+Husk å sette proxy-settings hvis jeg er på jobb. Evnt. bruk telefonen.
+
 Har kopiert tutorial4 til Pitchplanner. Vil strippe bort ting, og lage et skall. Prøvde med Grunt, men fant ikke ut hvordan jeg starter slik at den kjører kontinuerlig.
 
 
