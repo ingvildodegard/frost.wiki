@@ -19,5 +19,5 @@ Database username: frostdba
 
 To connect using the mongo shell:
 mongo ds037165.mongolab.com:37165/frost -u <dbuser> -p <dbpassword>
-To connect using a driver via the standard MongoDB URI (what's this?):
+To connect using a driver via the standard MongoDB URI:
   mongodb://<dbuser>:<dbpassword>@ds037165.mongolab.com:37165/frost
