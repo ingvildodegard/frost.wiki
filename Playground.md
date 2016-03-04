@@ -1,5 +1,7 @@
 Husk å sette proxy-settings hvis jeg er på jobb. Evnt. bruk telefonen.
 
+2016-03-04: Jobbet med pitchplanner. Fikk ikke til mlab, så jeg kjørte mongodb lokalt. Ser at users blir lagret ned riktig ved å sjekke http://localhost:1337/api/teams. 
+
 Jobb-pc:
 Status frost: Tror det virker mot Mongolab
 Status pitchplanner: Får det ikke til å virke mot Mongolab, men fikk autentiseringsfeil. Så at det var en eldre versjon av mongoose i package.json. Oppdaterte dette, men greide ikke kjøre npm install.
