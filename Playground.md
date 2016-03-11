@@ -1,5 +1,7 @@
 Husk å sette proxy-settings hvis jeg er på jobb. Evnt. bruk telefonen.
 
+2016-03-11: Fikset å sette contactperson på create team.
+
 2016-03-04: Jobbet med pitchplanner. Fikk ikke til mlab, så jeg kjørte mongodb lokalt. Ser at users blir lagret ned riktig ved å sjekke http://localhost:1337/api/teams. 
 
 Jobb-pc:
