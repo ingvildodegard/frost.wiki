@@ -3,6 +3,7 @@ Tutorial I am working on:
 
 
 Div
+* [Happymeter LKSK](https://github.com/Statoil/happyeye)
 * [Playground](Playground)
 * [Azure](Azure)
 * [Mongodb setup](Mongodb setup)
